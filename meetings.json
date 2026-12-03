@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T08:02:41.003474+00:00",
+  "updated_at": "2026-12-03T12:40:09.152810+00:00",
   "meetings": [
     {
       "name": "Young People's (ACYP)",
@@ -146,13 +146,13 @@
       "source": "Northern NJ"
     },
     {
-      "name": "Young People's (ACYP) Men",
+      "name": "Young People's (ACYP)",
       "day": "Tuesday",
       "time": "7:00 PM",
       "town": "Atlantic City",
       "location": "Venice Park Social Club",
       "address": "2125 N Riverside Ave, Atlantic City, NJ 08401, USA",
-      "types": "Men, Open, Step Study",
+      "types": "Open, Step Study",
       "lat": 39.3740996,
       "lon": -74.4575315,
       "source": "Cape Atlantic"
