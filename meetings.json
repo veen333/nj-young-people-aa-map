@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T15:42:38.266228+00:00",
+  "updated_at": "2026-12-23T17:24:31.406607+00:00",
   "meetings": [
     {
       "name": "Young People's (ACYP)",
@@ -180,6 +180,18 @@
       "lat": 40.960198035911,
       "lon": -74.051064799564,
       "source": "Northern NJ"
+    },
+    {
+      "name": "Young People's (ACYP)",
+      "day": "Wednesday",
+      "time": "1:30 PM",
+      "town": "Atlantic City",
+      "location": "Venice Park Social Club",
+      "address": "2125 N Riverside Ave, Atlantic City, NJ 08401, USA",
+      "types": "Living Sober, Open",
+      "lat": 39.3740996,
+      "lon": -74.4575315,
+      "source": "Cape Atlantic"
     },
     {
       "name": "Young People's (ACYP)",
@@ -378,7 +390,7 @@
       "day": "Friday",
       "time": "10:00 PM",
       "town": "Hampton",
-      "location": "Friends Of Bill W. Club, 165-169 Route 31 South",
+      "location": "(CONCURRENT) Friends Of Bill W. Club, 165-169 Route 31 South",
       "address": "165-169 Route 31 South, Hampton, NJ",
       "types": "Open Discussion",
       "lat": 40.709443972776,
@@ -473,7 +485,7 @@
   "source_counts": {
     "Northern NJ": 12,
     "South Jersey": 7,
-    "Cape Atlantic": 20
+    "Cape Atlantic": 21
   },
   "unmapped_count": 1
 }
